@@ -41,7 +41,12 @@
    "prozor": 1,
    "dueAt": "2026-12-02T01:00:00+01:00",
    "fajl": "nh_24w_w01_1080x1920.mp4",
-   "tekst": "Window 1 of 24 🕯️ Every December night in Wrenfield, Vermont, one window lights up. In 1962, one stayed dark."
+   "tekst": "Window 1 of 24 🕯️ Every December night in Wrenfield, Vermont, one window lights up. In 1962, one stayed dark.",
+   "zakazano": true,
+   "buffer_id": {
+    "tiktok": "6b0c19dbb0c89c1e602a4662",
+    "instagram": "6b0c19dcb0c89c1e602a46f8"
+   }
   },
   {
    "tip": "pin",
@@ -86,7 +91,9 @@
    "fajl": "nh_24w_pin_w06_1000x1500.jpg",
    "naslov": "Window 6 of 24 | Grumpy Carpenter Christmas Romance",
    "tekst": "He builds things for a living. Not feelings. Cocoa on the porch might be a start. A clean small-town Christmas romance with a happily ever after. Twenty-Four Windows by Noelle Hartley.",
-   "alt": "Window with a handmade wooden Christmas village lit by fairy lights, text Window 6 of 24"
+   "alt": "Window with a handmade wooden Christmas village lit by fairy lights, text Window 6 of 24",
+   "zakazano": true,
+   "buffer_id": "6b0c19dd6bb6589bea74f5d4"
   },
   {
    "tip": "pin",
