@@ -86,7 +86,12 @@
       "prozor": 2,
       "dueAt": "2026-12-03T01:00:00+01:00",
       "fajl": "nh_24w_w02_c_1080x1920.mp4",
-      "tekst": "Window 2 of 24 📖 This year the librarian brought the old tradition back, and found a diary next to a box marked 24."
+      "tekst": "Window 2 of 24 📖 This year the librarian brought the old tradition back, and found a diary next to a box marked 24.",
+      "zakazano": true,
+      "buffer_id": {
+        "tiktok": "6b0d2d5239c644af42952354",
+        "instagram": "6b0d2d5215035160ec12424e"
+      }
     },
     {
       "tip": "pin",
@@ -95,7 +100,9 @@
       "fajl": "nh_24w_pin_w07_1000x1500.jpg",
       "naslov": "Window 7 of 24 | Clean Christmas Romance Book",
       "tekst": "One week in. Seventeen windows to go, and one dark window she can't stop thinking about. A sweet small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Frosted window with a brass key on a red ribbon and a candle, text Window 7 of 24"
+      "alt": "Frosted window with a brass key on a red ribbon and a candle, text Window 7 of 24",
+      "zakazano": true,
+      "buffer_id": "6b0d2d53c1f25bc8653026ad"
     },
     {
       "tip": "video",
@@ -405,5 +412,5 @@
       "tekst": "Window 24 of 24 🎄 Christmas Eve on Orchard Lane. The whole town is waiting for the last window. Find out what happens in Twenty-Four Windows."
     }
   ],
-  "napomena": "Video stavke idu na TikTok i Instagram (2 mesta). Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi za tu mrezu. Prozori 8 do 24 jos nemaju slike: kad red ostane prazan, javi Milosu da treba nov talas slika."
+  "napomena": "Video stavke idu na TikTok i Instagram (2 mesta). Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi za tu mrezu. Svih 24 prozora ima videe (format C) i pinove; kad red ostane prazan, kampanja je potpuno zakazana."
 }
