@@ -109,7 +109,12 @@
       "prozor": 3,
       "dueAt": "2026-12-04T01:00:00+01:00",
       "fajl": "nh_24w_w03_c_1080x1920.mp4",
-      "tekst": "Window 3 of 24 🏡 In 1962, Window 24 stayed dark. The carpenter who lives there now doesn't do Christmas."
+      "tekst": "Window 3 of 24 🏡 In 1962, Window 24 stayed dark. The carpenter who lives there now doesn't do Christmas.",
+      "zakazano": true,
+      "buffer_id": {
+        "tiktok": "6b0fd070841a104dfb2c3044",
+        "instagram": "6b0fd0711d00db06e0246bba"
+      }
     },
     {
       "tip": "pin",
@@ -118,14 +123,21 @@
       "fajl": "nh_24w_pin_w08_1000x1500.jpg",
       "naslov": "Window 8 of 24 | Cozy Clean Christmas Romance Book",
       "tekst": "Twenty-three houses said yes. One answer was simple: that house doesn't do windows. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Row of small Vermont houses along a snowy street at dusk, many windows decorated and glowing warm gold, one modest farmhouse at the far end with all windows dark, text Window 8 of 24"
+      "alt": "Row of small Vermont houses along a snowy street at dusk, many windows decorated and glowing warm gold, one modest farmhouse at the far end with all windows dark, text Window 8 of 24",
+      "zakazano": true,
+      "buffer_id": "6b0fd072f9cba2d54a88e274"
     },
     {
       "tip": "video",
       "prozor": 4,
       "dueAt": "2026-12-05T01:00:00+01:00",
       "fajl": "nh_24w_w04_c_1080x1920.mp4",
-      "tekst": "Window 4 of 24 📷 Nobody in town will say what happened that winter. Some love stories wait sixty years for an ending."
+      "tekst": "Window 4 of 24 📷 Nobody in town will say what happened that winter. Some love stories wait sixty years for an ending.",
+      "zakazano": true,
+      "buffer_id": {
+        "tiktok": "6b0fd072f9cba2d54a88e436",
+        "instagram": "6b0fd073f9cba2d54a88e47b"
+      }
     },
     {
       "tip": "pin",
@@ -134,7 +146,9 @@
       "fajl": "nh_24w_pin_w09_1000x1500.jpg",
       "naslov": "Window 9 of 24 | Clean Small-Town Christmas Romance",
       "tekst": "Every night, the town walks from glow to glow. Cocoa in hand. One more window to find. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "A snowy sidewalk at dusk with many footprints leading toward a softly lit decorated window in the distance, paper lanterns hanging from a fence, text Window 9 of 24"
+      "alt": "A snowy sidewalk at dusk with many footprints leading toward a softly lit decorated window in the distance, paper lanterns hanging from a fence, text Window 9 of 24",
+      "zakazano": true,
+      "buffer_id": "6b0fd074841a104dfb2c31f3"
     },
     {
       "tip": "video",
