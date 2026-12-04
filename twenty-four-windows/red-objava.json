@@ -155,7 +155,12 @@
       "prozor": 5,
       "dueAt": "2026-12-06T01:00:00+01:00",
       "fajl": "nh_24w_w05_c_1080x1920.mp4",
-      "tekst": "Window 5 of 24 🏮 Every evening the whole town walks to the next window. She keeps ending up next to him."
+      "tekst": "Window 5 of 24 🏮 Every evening the whole town walks to the next window. She keeps ending up next to him.",
+      "zakazano": true,
+      "buffer_id": {
+        "tiktok": "6b12734d57351355013c18d8",
+        "instagram": "6b12734ed6295805229c1a98"
+      }
     },
     {
       "tip": "pin",
@@ -164,14 +169,21 @@
       "fajl": "nh_24w_pin_w10_1000x1500.jpg",
       "naslov": "Window 10 of 24 | Christmas Romance with a Secret from 1962",
       "tekst": "A postcard, signed only \"J.\" Faded, folded, and kept for a reason. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "An old vintage Christmas postcard lying face down on a snowy windowsill, faded ink handwriting too blurred to read, a sprig of holly beside it, warm window light, text Window 10 of 24"
+      "alt": "An old vintage Christmas postcard lying face down on a snowy windowsill, faded ink handwriting too blurred to read, a sprig of holly beside it, warm window light, text Window 10 of 24",
+      "zakazano": true,
+      "buffer_id": "6b12734f57351355013c19f2"
     },
     {
       "tip": "video",
       "prozor": 6,
       "dueAt": "2026-12-07T01:00:00+01:00",
       "fajl": "nh_24w_w06_c_1080x1920.mp4",
-      "tekst": "Window 6 of 24 ☕ He builds things for a living. Not feelings. Cocoa on the porch might be a start."
+      "tekst": "Window 6 of 24 ☕ He builds things for a living. Not feelings. Cocoa on the porch might be a start.",
+      "zakazano": true,
+      "buffer_id": {
+        "tiktok": "6b127350d3e9383dde5ca8e1",
+        "instagram": "6b127350d6295805229c1d15"
+      }
     },
     {
       "tip": "pin",
@@ -180,7 +192,9 @@
       "fajl": "nh_24w_pin_w11_1000x1500.jpg",
       "naslov": "Window 11 of 24 | Cozy Clean Christmas Romance Book",
       "tekst": "The tradition crossed an ocean more than a century ago. It started in a little town in Germany. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Old steamer trunk with worn leather straps sitting in a snowy farmhouse attic under a small round window, a few old Christmas ornaments wrapped in paper inside, warm lamp light, text Window 11 of 24"
+      "alt": "Old steamer trunk with worn leather straps sitting in a snowy farmhouse attic under a small round window, a few old Christmas ornaments wrapped in paper inside, warm lamp light, text Window 11 of 24",
+      "zakazano": true,
+      "buffer_id": "6b127351d6295805229c1d4e"
     },
     {
       "tip": "video",
