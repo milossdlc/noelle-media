@@ -201,7 +201,12 @@
       "prozor": 7,
       "dueAt": "2026-12-08T01:00:00+01:00",
       "fajl": "nh_24w_w07_c_1080x1920.mp4",
-      "tekst": "Window 7 of 24 🗝️ One week in. Seventeen windows to go. And one dark window she can't stop thinking about."
+      "tekst": "Window 7 of 24 🗝️ One week in. Seventeen windows to go. And one dark window she can't stop thinking about.",
+      "zakazano": true,
+      "buffer_id": {
+        "tiktok": "6b1516378f3fff7d72cf9e7c",
+        "instagram": "6b151638917a597feb9e0821"
+      }
     },
     {
       "tip": "pin",
@@ -210,14 +215,21 @@
       "fajl": "nh_24w_pin_w12_1000x1500.jpg",
       "naslov": "Window 12 of 24 | Clean Small-Town Christmas Romance",
       "tekst": "She came with two suitcases. And a contract that ends on December 31. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Two vintage leather suitcases standing beside the door of a small rented room, a wool coat on a hook, snow falling past the window at dusk, text Window 12 of 24"
+      "alt": "Two vintage leather suitcases standing beside the door of a small rented room, a wool coat on a hook, snow falling past the window at dusk, text Window 12 of 24",
+      "zakazano": true,
+      "buffer_id": "6b151638b4760ec00e5a708f"
     },
     {
       "tip": "video",
       "prozor": 8,
       "dueAt": "2026-12-09T01:00:00+01:00",
       "fajl": "nh_24w_w08_c_1080x1920.mp4",
-      "tekst": "Window 8 of 24 🏠 Twenty-three houses said yes to the Advent Windows. The twenty-fourth said no."
+      "tekst": "Window 8 of 24 🏠 Twenty-three houses said yes to the Advent Windows. The twenty-fourth said no.",
+      "zakazano": true,
+      "buffer_id": {
+        "tiktok": "6b1516396f7991d6c524fe81",
+        "instagram": "6b15163a1835e1e9e92adb9c"
+      }
     },
     {
       "tip": "pin",
@@ -226,7 +238,9 @@
       "fajl": "nh_24w_pin_w13_1000x1500.jpg",
       "naslov": "Window 13 of 24 | Christmas Romance with a Secret from 1962",
       "tekst": "A quiet carpenter in his late grandmother's house. And the one window he won't light. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "A carpenter's toolbox and a wooden ladder leaning against a snowy porch of a neighbor's house, a freshly repaired window frame, warm light inside, text Window 13 of 24"
+      "alt": "A carpenter's toolbox and a wooden ladder leaning against a snowy porch of a neighbor's house, a freshly repaired window frame, warm light inside, text Window 13 of 24",
+      "zakazano": true,
+      "buffer_id": "6b15163ab4760ec00e5a7198"
     },
     {
       "tip": "video",
