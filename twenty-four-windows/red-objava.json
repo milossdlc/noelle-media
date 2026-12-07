@@ -22,9 +22,7 @@
     "media_base": "https://raw.githubusercontent.com/milossdlc/noelle-media/main/twenty-four-windows/advent/",
     "hashtags_tiktok": "#christmasromance #cleanromance #booktok #smalltownromance #christmasbooks #holidayreads",
     "hashtags_instagram": "#christmasromance #cleanromance #booktok #bookstagram #smalltownromance #christmasbooks #holidayreads",
-    "zavrsetak_teksta": "Twenty-Four Windows, a clean small-town Christmas romance. Link in bio.",
-    "tiktok_schedulingType": "notification",
-    "tiktok_vreme": "TikTok podsetnik (notification) zakazuj 5 sati pre dueAt video stavke, tj. u 20:00 po Berlinu prethodnog dana (14:00 ET), da ga Milos dobije dok je budan; Instagram ostaje na dueAt."
+    "zavrsetak_teksta": "Twenty-Four Windows, a clean small-town Christmas romance. Link in bio."
   },
   "red": [
     {
@@ -478,5 +476,5 @@
       "format": "P"
     }
   ],
-  "napomena": "Od 08.12.: TikTok objave se zakazuju sa schedulingType 'notification' (Milos ih objavljuje iz TikTok aplikacije uz popularan zvuk); Instagram i Pinterest ostaju 'automatic'. Video stavka = TikTok (notification) + Instagram (automatic), pin = Pinterest. Pin title = polje naslov. Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi."
+  "napomena": "TikTok, Instagram i Pinterest idu automatski (Milos 08.12.: TikTok ostaje automatski). Video stavka = TikTok + Instagram, pin = Pinterest. Pin title = polje naslov. Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi."
 }
