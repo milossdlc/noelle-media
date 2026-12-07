@@ -97,10 +97,10 @@
       "tip": "pin",
       "prozor": 7,
       "dueAt": "2026-12-03T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w07_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w07_v2_1000x1500.jpg",
       "naslov": "Window 7 of 24 | Clean Christmas Romance Book",
-      "tekst": "One week in. Seventeen windows to go, and one dark window she can't stop thinking about. A sweet small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Frosted window with a brass key on a red ribbon and a candle, text Window 7 of 24",
+      "tekst": "One week in. One window still dark. And she can't stop looking at it. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: One week in. One window still dark.",
       "zakazano": true,
       "buffer_id": "6b0d2d53c1f25bc8653026ad"
     },
@@ -120,10 +120,10 @@
       "tip": "pin",
       "prozor": 8,
       "dueAt": "2026-12-04T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w08_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w08_v2_1000x1500.jpg",
       "naslov": "Window 8 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "Twenty-three houses said yes. One answer was simple: that house doesn't do windows. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Row of small Vermont houses along a snowy street at dusk, many windows decorated and glowing warm gold, one modest farmhouse at the far end with all windows dark, text Window 8 of 24",
+      "tekst": "23 houses said yes. His said no. He doesn't do Christmas. She doesn't give up. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: 23 houses said yes. His said no.",
       "zakazano": true,
       "buffer_id": "6b0fd072f9cba2d54a88e274"
     },
@@ -143,10 +143,10 @@
       "tip": "pin",
       "prozor": 9,
       "dueAt": "2026-12-05T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w09_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w09_v2_1000x1500.jpg",
       "naslov": "Window 9 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "Every night, the town walks from glow to glow. Cocoa in hand. One more window to find. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "A snowy sidewalk at dusk with many footprints leading toward a softly lit decorated window in the distance, paper lanterns hanging from a fence, text Window 9 of 24",
+      "tekst": "The whole town walks window to window. And she keeps ending up next to him. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: The whole town walks window to window.",
       "zakazano": true,
       "buffer_id": "6b0fd074841a104dfb2c31f3"
     },
@@ -166,10 +166,10 @@
       "tip": "pin",
       "prozor": 10,
       "dueAt": "2026-12-06T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w10_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w10_v2_1000x1500.jpg",
       "naslov": "Window 10 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "A postcard, signed only \"J.\" Faded, folded, and kept for a reason. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "An old vintage Christmas postcard lying face down on a snowy windowsill, faded ink handwriting too blurred to read, a sprig of holly beside it, warm window light, text Window 10 of 24",
+      "tekst": "A 1962 postcard, signed only \"J.\" Who was J? And why was it kept? A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: A 1962 postcard, signed only \"J.\"",
       "zakazano": true,
       "buffer_id": "6b12734f57351355013c19f2"
     },
@@ -189,10 +189,10 @@
       "tip": "pin",
       "prozor": 11,
       "dueAt": "2026-12-07T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w11_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w11_v2_1000x1500.jpg",
       "naslov": "Window 11 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "The tradition crossed an ocean more than a century ago. It started in a little town in Germany. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Old steamer trunk with worn leather straps sitting in a snowy farmhouse attic under a small round window, a few old Christmas ornaments wrapped in paper inside, warm lamp light, text Window 11 of 24",
+      "tekst": "This tradition crossed an ocean. From a tiny town in Germany to snowy Vermont. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: This tradition crossed an ocean.",
       "zakazano": true,
       "buffer_id": "6b127351d6295805229c1d4e"
     },
@@ -200,8 +200,8 @@
       "tip": "video",
       "prozor": 7,
       "dueAt": "2026-12-08T01:00:00+01:00",
-      "fajl": "nh_24w_w07_c_1080x1920.mp4",
-      "tekst": "Window 7 of 24 🗝️ One week in. Seventeen windows to go. And one dark window she can't stop thinking about.",
+      "fajl": "nh_24w_w07_d_1080x1920.mp4",
+      "tekst": "One week in. One window still dark. And she can't stop looking at it. 🕯️ (Window 7/24)",
       "zakazano": true,
       "buffer_id": {
         "tiktok": "6b1516378f3fff7d72cf9e7c",
@@ -212,10 +212,10 @@
       "tip": "pin",
       "prozor": 12,
       "dueAt": "2026-12-08T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w12_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w12_v2_1000x1500.jpg",
       "naslov": "Window 12 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "She came with two suitcases. And a contract that ends on December 31. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Two vintage leather suitcases standing beside the door of a small rented room, a wool coat on a hook, snow falling past the window at dusk, text Window 12 of 24",
+      "tekst": "She packed for 24 days. Not for falling in love. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: She packed for 24 days.",
       "zakazano": true,
       "buffer_id": "6b151638b4760ec00e5a708f"
     },
@@ -223,8 +223,8 @@
       "tip": "video",
       "prozor": 8,
       "dueAt": "2026-12-09T01:00:00+01:00",
-      "fajl": "nh_24w_w08_c_1080x1920.mp4",
-      "tekst": "Window 8 of 24 🏠 Twenty-three houses said yes to the Advent Windows. The twenty-fourth said no.",
+      "fajl": "nh_24w_w08_d_1080x1920.mp4",
+      "tekst": "23 houses said yes. His said no. He doesn't do Christmas. She doesn't give up. 🕯️ (Window 8/24)",
       "zakazano": true,
       "buffer_id": {
         "tiktok": "6b1516396f7991d6c524fe81",
@@ -235,10 +235,10 @@
       "tip": "pin",
       "prozor": 13,
       "dueAt": "2026-12-09T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w13_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w13_v2_1000x1500.jpg",
       "naslov": "Window 13 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "A quiet carpenter in his late grandmother's house. And the one window he won't light. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "A carpenter's toolbox and a wooden ladder leaning against a snowy porch of a neighbor's house, a freshly repaired window frame, warm light inside, text Window 13 of 24",
+      "tekst": "The grumpy carpenter next door has one window he refuses to light. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: The grumpy carpenter next door",
       "zakazano": true,
       "buffer_id": "6b15163ab4760ec00e5a7198"
     },
@@ -246,8 +246,8 @@
       "tip": "video",
       "prozor": 9,
       "dueAt": "2026-12-10T01:00:00+01:00",
-      "fajl": "nh_24w_w09_c_1080x1920.mp4",
-      "tekst": "Window 9 of 24 ☕ Every night the whole town walks from glow to glow, cocoa in hand.",
+      "fajl": "nh_24w_w09_d_1080x1920.mp4",
+      "tekst": "The whole town walks window to window. And she keeps ending up next to him. 🕯️ (Window 9/24)",
       "zakazano": true,
       "buffer_id": {
         "tiktok": "6b1704119c330c6ae01a87c8",
@@ -258,10 +258,10 @@
       "tip": "pin",
       "prozor": 14,
       "dueAt": "2026-12-10T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w14_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w14_v2_1000x1500.jpg",
       "naslov": "Window 14 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "Some boxes wait in the attic for sixty years. This one was marked 24. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Dusty farmhouse attic at dusk, slanted wooden beams, a single old cardboard box under a small window, a beam of warm light from a lantern on the floor, text Window 14 of 24",
+      "tekst": "A box hidden in the attic for 60 years. Nobody was supposed to find it. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: A box hidden in the attic for 60 years.",
       "zakazano": true,
       "buffer_id": "6b17041335962ff45d50248d"
     },
@@ -269,197 +269,197 @@
       "tip": "video",
       "prozor": 10,
       "dueAt": "2026-12-11T01:00:00+01:00",
-      "fajl": "nh_24w_w10_c_1080x1920.mp4",
-      "tekst": "Window 10 of 24 ✉️ A postcard from long ago, signed only \"J.\" Who was J?"
+      "fajl": "nh_24w_w10_d_1080x1920.mp4",
+      "tekst": "A 1962 postcard, signed only \"J.\" Who was J? And why was it kept? 🕯️ (Window 10/24)"
     },
     {
       "tip": "pin",
       "prozor": 15,
       "dueAt": "2026-12-11T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w15_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w15_v2_1000x1500.jpg",
       "naslov": "Window 15 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "A letter that was never sent. Some words wait a long time for the right reader. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "An old sealed envelope with a vintage stamp lying on a wooden table beside a candle, a pine sprig and a fountain pen, snowy window behind, text Window 15 of 24"
+      "tekst": "A love letter that was never sent. Some words wait 60 years for the right reader. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: A love letter that was never sent."
     },
     {
       "tip": "video",
       "prozor": 11,
       "dueAt": "2026-12-12T01:00:00+01:00",
-      "fajl": "nh_24w_w11_c_1080x1920.mp4",
-      "tekst": "Window 11 of 24 🌍 The Advent Windows came to Wrenfield from Goslar, Germany, more than a century ago."
+      "fajl": "nh_24w_w11_d_1080x1920.mp4",
+      "tekst": "This tradition crossed an ocean. From a tiny town in Germany to snowy Vermont. 🕯️ (Window 11/24)"
     },
     {
       "tip": "pin",
       "prozor": 16,
       "dueAt": "2026-12-12T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w16_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w16_v2_1000x1500.jpg",
       "naslov": "Window 16 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "A librarian who plans to leave. A carpenter who plans to stay out of it. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Two steaming mugs on a snowy wooden bench outside a lit house, a wool scarf draped over the bench, fairy lights on the porch railing, text Window 16 of 24"
+      "tekst": "She's leaving. He's staying out of it. Neither plan is going well. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: She's leaving. He's staying out of it."
     },
     {
       "tip": "video",
       "prozor": 12,
       "dueAt": "2026-12-13T01:00:00+01:00",
-      "fajl": "nh_24w_w12_c_1080x1920.mp4",
-      "tekst": "Window 12 of 24 🧳 She came to Wrenfield with two suitcases and a plan to leave before anything could ask her to stay."
+      "fajl": "nh_24w_w12_d_1080x1920.mp4",
+      "tekst": "She packed for 24 days. Not for falling in love. 🕯️ (Window 12/24)"
     },
     {
       "tip": "pin",
       "prozor": 17,
       "dueAt": "2026-12-13T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w17_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w17_v2_1000x1500.jpg",
       "naslov": "Window 17 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "Every night, a new neighbor. Every neighbor, a new clue. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "A small-town diner window at dusk with steam on the glass, a counter with pie under glass domes visible inside, snow on the sill, text Window 17 of 24"
+      "tekst": "Every night, a new neighbor. Every neighbor, a new clue. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: Every night, a new neighbor."
     },
     {
       "tip": "video",
       "prozor": 13,
       "dueAt": "2026-12-14T01:00:00+01:00",
-      "fajl": "nh_24w_w13_c_1080x1920.mp4",
-      "tekst": "Window 13 of 24 🔨 A quiet carpenter living in his late grandmother's house on Orchard Lane, and the one window he won't light."
+      "fajl": "nh_24w_w13_d_1080x1920.mp4",
+      "tekst": "The grumpy carpenter next door has one window he refuses to light. 🕯️ (Window 13/24)"
     },
     {
       "tip": "pin",
       "prozor": 18,
       "dueAt": "2026-12-14T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w18_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w18_v2_1000x1500.jpg",
       "naslov": "Window 18 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "A job offer in Chicago. An answer she keeps putting off. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "A train station platform in a small snowy Vermont town at dusk, an empty bench, a lit station lamp, tracks disappearing into the snow, text Window 18 of 24"
+      "tekst": "Chicago offered her the dream job. She still hasn't said yes. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: Chicago offered her the dream job."
     },
     {
       "tip": "video",
       "prozor": 14,
       "dueAt": "2026-12-15T01:00:00+01:00",
-      "fajl": "nh_24w_w14_c_1080x1920.mp4",
-      "tekst": "Window 14 of 24 📦 Some boxes wait in the attic for sixty years. This one was marked 24."
+      "fajl": "nh_24w_w14_d_1080x1920.mp4",
+      "tekst": "A box hidden in the attic for 60 years. Nobody was supposed to find it. 🕯️ (Window 14/24)"
     },
     {
       "tip": "pin",
       "prozor": 19,
       "dueAt": "2026-12-15T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w19_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w19_v2_1000x1500.jpg",
       "naslov": "Window 19 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "She came to bring back a tradition. She didn't plan on finding a home. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "A small library building on a snowy town green at dusk, every window glowing warm, a wreath on the door, footprints leading to the steps, text Window 19 of 24"
+      "tekst": "She came to bring back a tradition. She didn't plan on finding a home. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: She came to bring back a tradition."
     },
     {
       "tip": "video",
       "prozor": 15,
       "dueAt": "2026-12-16T01:00:00+01:00",
-      "fajl": "nh_24w_w15_c_1080x1920.mp4",
-      "tekst": "Window 15 of 24 💌 A letter that was never sent. Some words wait a long time for the right reader."
+      "fajl": "nh_24w_w15_d_1080x1920.mp4",
+      "tekst": "A love letter that was never sent. Some words wait 60 years for the right reader. 🕯️ (Window 15/24)"
     },
     {
       "tip": "pin",
       "prozor": 20,
       "dueAt": "2026-12-16T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w20_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w20_v2_1000x1500.jpg",
       "naslov": "Window 20 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "Some windows stay dark for a reason. Some reasons stop mattering. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "An unlit candle in an old brass candleholder on the inside sill of a dark farmhouse window, frost on the glass, blue night outside, text Window 20 of 24"
+      "tekst": "Some windows stay dark for a reason. Some reasons stop mattering. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: Some windows stay dark for a reason."
     },
     {
       "tip": "video",
       "prozor": 16,
       "dueAt": "2026-12-17T01:00:00+01:00",
-      "fajl": "nh_24w_w16_c_1080x1920.mp4",
-      "tekst": "Window 16 of 24 ☕ A librarian who plans to leave. A carpenter who plans to stay out of it. Neither plan is going well."
+      "fajl": "nh_24w_w16_d_1080x1920.mp4",
+      "tekst": "She's leaving. He's staying out of it. Neither plan is going well. 🕯️ (Window 16/24)"
     },
     {
       "tip": "pin",
       "prozor": 21,
       "dueAt": "2026-12-17T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w21_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w21_v2_1000x1500.jpg",
       "naslov": "Window 21 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "The whole town is counting the nights. Three windows left. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "A snowy town green at night with a tall decorated Christmas tree, strings of warm lights, small houses with glowing windows all around, text Window 21 of 24"
+      "tekst": "Three windows left. And the whole town is counting. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: Three windows left."
     },
     {
       "tip": "video",
       "prozor": 17,
       "dueAt": "2026-12-18T01:00:00+01:00",
-      "fajl": "nh_24w_w17_c_1080x1920.mp4",
-      "tekst": "Window 17 of 24 🕵️ Every night in Wrenfield brings a new window, a new neighbor, and a new clue."
+      "fajl": "nh_24w_w17_d_1080x1920.mp4",
+      "tekst": "Every night, a new neighbor. Every neighbor, a new clue. 🕯️ (Window 17/24)"
     },
     {
       "tip": "pin",
       "prozor": 22,
       "dueAt": "2026-12-18T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w22_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w22_v2_1000x1500.jpg",
       "naslov": "Window 22 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "A postcard. A box. A letter. The clues are starting to fit. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "An old red barn at night in the snow, its big door slightly open, warm lamp light and a glimpse of a workbench inside, text Window 22 of 24"
+      "tekst": "A postcard. A box. A letter. The clues are finally starting to fit. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: A postcard. A box. A letter."
     },
     {
       "tip": "video",
       "prozor": 18,
       "dueAt": "2026-12-19T01:00:00+01:00",
-      "fajl": "nh_24w_w18_c_1080x1920.mp4",
-      "tekst": "Window 18 of 24 🏙️ A job offer in Chicago is waiting for her answer. She keeps putting it off."
+      "fajl": "nh_24w_w18_d_1080x1920.mp4",
+      "tekst": "Chicago offered her the dream job. She still hasn't said yes. 🕯️ (Window 18/24)"
     },
     {
       "tip": "pin",
       "prozor": 23,
       "dueAt": "2026-12-19T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w23_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w23_v2_1000x1500.jpg",
       "naslov": "Window 23 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "One more night. One window left to light. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Snowy Orchard Lane at night, a row of mailboxes, a farmhouse at the end of the lane with lights on downstairs and the upstairs window still dark, text Window 23 of 24"
+      "tekst": "One more night. One window left to light. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: One more night."
     },
     {
       "tip": "video",
       "prozor": 19,
       "dueAt": "2026-12-20T01:00:00+01:00",
-      "fajl": "nh_24w_w19_c_1080x1920.mp4",
-      "tekst": "Window 19 of 24 🏡 She came to bring back a tradition. She didn't plan on finding a home."
+      "fajl": "nh_24w_w19_d_1080x1920.mp4",
+      "tekst": "She came to bring back a tradition. She didn't plan on finding a home. 🕯️ (Window 19/24)"
     },
     {
       "tip": "pin",
       "prozor": 24,
       "dueAt": "2026-12-20T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w24_1000x1500.jpg",
+      "fajl": "nh_24w_pin_w24_v2_1000x1500.jpg",
       "naslov": "Window 24 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "Christmas Eve on Orchard Lane. The whole town is waiting for Window 24. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Many people seen from behind gathered in the snow on a country lane at night with lanterns, looking toward a white farmhouse, faces not visible, text Window 24 of 24"
+      "tekst": "Christmas Eve on Orchard Lane. The last window. The whole town is watching. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
+      "alt": "Couple in a snowy Vermont town at Christmas night, text: Christmas Eve on Orchard Lane."
     },
     {
       "tip": "video",
       "prozor": 20,
       "dueAt": "2026-12-21T01:00:00+01:00",
-      "fajl": "nh_24w_w20_c_1080x1920.mp4",
-      "tekst": "Window 20 of 24 🕯️ Some windows stay dark for a reason. Some reasons stop mattering."
+      "fajl": "nh_24w_w20_d_1080x1920.mp4",
+      "tekst": "Some windows stay dark for a reason. Some reasons stop mattering. 🕯️ (Window 20/24)"
     },
     {
       "tip": "video",
       "prozor": 21,
       "dueAt": "2026-12-22T01:00:00+01:00",
-      "fajl": "nh_24w_w21_c_1080x1920.mp4",
-      "tekst": "Window 21 of 24 ✨ The whole town is counting the nights. Three windows left."
+      "fajl": "nh_24w_w21_d_1080x1920.mp4",
+      "tekst": "Three windows left. And the whole town is counting. 🕯️ (Window 21/24)"
     },
     {
       "tip": "video",
       "prozor": 22,
       "dueAt": "2026-12-23T01:00:00+01:00",
-      "fajl": "nh_24w_w22_c_1080x1920.mp4",
-      "tekst": "Window 22 of 24 🧩 A postcard signed J. A box marked 24. A letter never sent. The clues are starting to fit."
+      "fajl": "nh_24w_w22_d_1080x1920.mp4",
+      "tekst": "A postcard. A box. A letter. The clues are finally starting to fit. 🕯️ (Window 22/24)"
     },
     {
       "tip": "video",
       "prozor": 23,
       "dueAt": "2026-12-24T01:00:00+01:00",
-      "fajl": "nh_24w_w23_c_1080x1920.mp4",
-      "tekst": "Window 23 of 24 🌙 One more night. One window left to light."
+      "fajl": "nh_24w_w23_d_1080x1920.mp4",
+      "tekst": "One more night. One window left to light. 🕯️ (Window 23/24)"
     },
     {
       "tip": "video",
       "prozor": 24,
       "dueAt": "2026-12-25T01:00:00+01:00",
-      "fajl": "nh_24w_w24_c_1080x1920.mp4",
-      "tekst": "Window 24 of 24 🎄 Christmas Eve on Orchard Lane. The whole town is waiting for the last window. Find out what happens in Twenty-Four Windows."
+      "fajl": "nh_24w_w24_d_1080x1920.mp4",
+      "tekst": "Christmas Eve on Orchard Lane. The last window. The whole town is watching. 🕯️ (Window 24/24)"
     }
   ],
-  "napomena": "Video stavke idu na TikTok i Instagram (2 mesta). Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi za tu mrezu. Svih 24 prozora ima videe (format C) i pinove; kad red ostane prazan, kampanja je potpuno zakazana."
+  "napomena": "Od 07.12.: format D (udica u prvoj sekundi, scene sa likovima, 8 s). Video = TikTok + Instagram, pin = Pinterest. Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi."
 }
