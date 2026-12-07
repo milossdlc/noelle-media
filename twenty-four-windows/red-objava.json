@@ -247,7 +247,12 @@
       "prozor": 9,
       "dueAt": "2026-12-10T01:00:00+01:00",
       "fajl": "nh_24w_w09_c_1080x1920.mp4",
-      "tekst": "Window 9 of 24 ☕ Every night the whole town walks from glow to glow, cocoa in hand."
+      "tekst": "Window 9 of 24 ☕ Every night the whole town walks from glow to glow, cocoa in hand.",
+      "zakazano": true,
+      "buffer_id": {
+        "tiktok": "6b1704119c330c6ae01a87c8",
+        "instagram": "6b1704129c330c6ae01a8c9b"
+      }
     },
     {
       "tip": "pin",
@@ -256,7 +261,9 @@
       "fajl": "nh_24w_pin_w14_1000x1500.jpg",
       "naslov": "Window 14 of 24 | Cozy Clean Christmas Romance Book",
       "tekst": "Some boxes wait in the attic for sixty years. This one was marked 24. A sweet, clean small-town Christmas romance. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Dusty farmhouse attic at dusk, slanted wooden beams, a single old cardboard box under a small window, a beam of warm light from a lantern on the floor, text Window 14 of 24"
+      "alt": "Dusty farmhouse attic at dusk, slanted wooden beams, a single old cardboard box under a small window, a beam of warm light from a lantern on the floor, text Window 14 of 24",
+      "zakazano": true,
+      "buffer_id": "6b17041335962ff45d50248d"
     },
     {
       "tip": "video",
