@@ -22,7 +22,8 @@
     "media_base": "https://raw.githubusercontent.com/milossdlc/noelle-media/main/twenty-four-windows/advent/",
     "hashtags_tiktok": "#christmasromance #cleanromance #booktok #smalltownromance #christmasbooks #holidayreads",
     "hashtags_instagram": "#christmasromance #cleanromance #booktok #bookstagram #smalltownromance #christmasbooks #holidayreads",
-    "zavrsetak_teksta": "Twenty-Four Windows, a clean small-town Christmas romance. Link in bio."
+    "zavrsetak_teksta": "Twenty-Four Windows, a clean small-town Christmas romance. Link in bio.",
+    "tiktok_schedulingType": "notification"
   },
   "red": [
     {
@@ -212,10 +213,10 @@
       "tip": "pin",
       "prozor": 12,
       "dueAt": "2026-12-08T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w12_v2_1000x1500.jpg",
-      "naslov": "Window 12 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "She packed for 24 days. Not for falling in love. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: She packed for 24 days.",
+      "fajl": "nh_24w_pin_w12_v3_1000x1500.jpg",
+      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
+      "tekst": "Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
       "buffer_id": "6b151638b4760ec00e5a708f"
     },
@@ -235,10 +236,10 @@
       "tip": "pin",
       "prozor": 13,
       "dueAt": "2026-12-09T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w13_v2_1000x1500.jpg",
-      "naslov": "Window 13 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "The grumpy carpenter next door has one window he refuses to light. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: The grumpy carpenter next door",
+      "fajl": "nh_24w_pin_w13_v3_1000x1500.jpg",
+      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
+      "tekst": "Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
       "buffer_id": "6b15163ab4760ec00e5a7198"
     },
@@ -258,10 +259,10 @@
       "tip": "pin",
       "prozor": 14,
       "dueAt": "2026-12-10T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w14_v2_1000x1500.jpg",
-      "naslov": "Window 14 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "A box hidden in the attic for 60 years. Nobody was supposed to find it. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: A box hidden in the attic for 60 years.",
+      "fajl": "nh_24w_pin_w14_v3_1000x1500.jpg",
+      "naslov": "Sweet Christmas Romance with a Secret from 1962",
+      "tekst": "Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
       "buffer_id": "6b17041335962ff45d50248d"
     },
@@ -270,196 +271,211 @@
       "prozor": 10,
       "dueAt": "2026-12-11T01:00:00+01:00",
       "fajl": "nh_24w_w10_d_1080x1920.mp4",
-      "tekst": "A 1962 postcard, signed only \"J.\" Who was J? And why was it kept? 🕯️ (Window 10/24)"
+      "tekst": "A 1962 postcard, signed only \"J.\" Who was J? And why was it kept? 🕯️ (Window 10/24)",
+      "format": "D"
     },
     {
       "tip": "pin",
       "prozor": 15,
       "dueAt": "2026-12-11T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w15_v2_1000x1500.jpg",
-      "naslov": "Window 15 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "A love letter that was never sent. Some words wait 60 years for the right reader. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: A love letter that was never sent."
+      "fajl": "nh_24w_pin_w15_v3_1000x1500.jpg",
+      "naslov": "Clean Christmas Romance Books to Read This December",
+      "tekst": "Clean Christmas Romance Books to Read This December. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Clean Christmas Romance Books to Read This December, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 11,
       "dueAt": "2026-12-12T01:00:00+01:00",
       "fajl": "nh_24w_w11_d_1080x1920.mp4",
-      "tekst": "This tradition crossed an ocean. From a tiny town in Germany to snowy Vermont. 🕯️ (Window 11/24)"
+      "tekst": "Books that feel like a Hallmark movie? Grumpy carpenter, sunshine librarian, a snowy Vermont small town and a secret from 1962. Clean, cozy, happy ending. ✅ (Window 11/24)",
+      "format": "L"
     },
     {
       "tip": "pin",
       "prozor": 16,
       "dueAt": "2026-12-12T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w16_v2_1000x1500.jpg",
-      "naslov": "Window 16 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "She's leaving. He's staying out of it. Neither plan is going well. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: She's leaving. He's staying out of it."
+      "fajl": "nh_24w_pin_w16_v3_1000x1500.jpg",
+      "naslov": "Cozy Small-Town Christmas Romance (No Spice)",
+      "tekst": "Cozy Small-Town Christmas Romance (No Spice). Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Cozy Small-Town Christmas Romance (No Spice), cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 12,
       "dueAt": "2026-12-13T01:00:00+01:00",
       "fajl": "nh_24w_w12_d_1080x1920.mp4",
-      "tekst": "She packed for 24 days. Not for falling in love. 🕯️ (Window 12/24)"
+      "tekst": "POV: you moved to a tiny Vermont town for 24 days. And the grumpy carpenter won't light his window. 🕯️ (Window 12/24)",
+      "format": "P"
     },
     {
       "tip": "pin",
       "prozor": 17,
       "dueAt": "2026-12-13T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w17_v2_1000x1500.jpg",
-      "naslov": "Window 17 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "Every night, a new neighbor. Every neighbor, a new clue. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: Every night, a new neighbor."
+      "fajl": "nh_24w_pin_w17_v3_1000x1500.jpg",
+      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
+      "tekst": "Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 13,
       "dueAt": "2026-12-14T01:00:00+01:00",
       "fajl": "nh_24w_w13_d_1080x1920.mp4",
-      "tekst": "The grumpy carpenter next door has one window he refuses to light. 🕯️ (Window 13/24)"
+      "tekst": "The grumpy carpenter next door has one window he refuses to light. 🕯️ (Window 13/24)",
+      "format": "D"
     },
     {
       "tip": "pin",
       "prozor": 18,
       "dueAt": "2026-12-14T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w18_v2_1000x1500.jpg",
-      "naslov": "Window 18 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "Chicago offered her the dream job. She still hasn't said yes. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: Chicago offered her the dream job."
+      "fajl": "nh_24w_pin_w18_v3_1000x1500.jpg",
+      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
+      "tekst": "Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 14,
       "dueAt": "2026-12-15T01:00:00+01:00",
       "fajl": "nh_24w_w14_d_1080x1920.mp4",
-      "tekst": "A box hidden in the attic for 60 years. Nobody was supposed to find it. 🕯️ (Window 14/24)"
+      "tekst": "Christmas romance checklist? Grumpy carpenter, sunshine librarian, a snowy Vermont small town and a secret from 1962. Clean, cozy, happy ending. ✅ (Window 14/24)",
+      "format": "L"
     },
     {
       "tip": "pin",
       "prozor": 19,
       "dueAt": "2026-12-15T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w19_v2_1000x1500.jpg",
-      "naslov": "Window 19 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "She came to bring back a tradition. She didn't plan on finding a home. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: She came to bring back a tradition."
+      "fajl": "nh_24w_pin_w19_v3_1000x1500.jpg",
+      "naslov": "Sweet Christmas Romance with a Secret from 1962",
+      "tekst": "Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 15,
       "dueAt": "2026-12-16T01:00:00+01:00",
       "fajl": "nh_24w_w15_d_1080x1920.mp4",
-      "tekst": "A love letter that was never sent. Some words wait 60 years for the right reader. 🕯️ (Window 15/24)"
+      "tekst": "POV: you find a love letter that was never sent. Sixty years too late. Or right on time. 🕯️ (Window 15/24)",
+      "format": "P"
     },
     {
       "tip": "pin",
       "prozor": 20,
       "dueAt": "2026-12-16T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w20_v2_1000x1500.jpg",
-      "naslov": "Window 20 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "Some windows stay dark for a reason. Some reasons stop mattering. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: Some windows stay dark for a reason."
+      "fajl": "nh_24w_pin_w20_v3_1000x1500.jpg",
+      "naslov": "Clean Christmas Romance Books to Read This December",
+      "tekst": "Clean Christmas Romance Books to Read This December. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Clean Christmas Romance Books to Read This December, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 16,
       "dueAt": "2026-12-17T01:00:00+01:00",
       "fajl": "nh_24w_w16_d_1080x1920.mp4",
-      "tekst": "She's leaving. He's staying out of it. Neither plan is going well. 🕯️ (Window 16/24)"
+      "tekst": "She's leaving. He's staying out of it. Neither plan is going well. 🕯️ (Window 16/24)",
+      "format": "D"
     },
     {
       "tip": "pin",
       "prozor": 21,
       "dueAt": "2026-12-17T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w21_v2_1000x1500.jpg",
-      "naslov": "Window 21 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "Three windows left. And the whole town is counting. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: Three windows left."
+      "fajl": "nh_24w_pin_w21_v3_1000x1500.jpg",
+      "naslov": "Cozy Small-Town Christmas Romance (No Spice)",
+      "tekst": "Cozy Small-Town Christmas Romance (No Spice). Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Cozy Small-Town Christmas Romance (No Spice), cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 17,
       "dueAt": "2026-12-18T01:00:00+01:00",
       "fajl": "nh_24w_w17_d_1080x1920.mp4",
-      "tekst": "Every night, a new neighbor. Every neighbor, a new clue. 🕯️ (Window 17/24)"
+      "tekst": "Read this in December if you love? Grumpy carpenter, sunshine librarian, a snowy Vermont small town and a secret from 1962. Clean, cozy, happy ending. ✅ (Window 17/24)",
+      "format": "L"
     },
     {
       "tip": "pin",
       "prozor": 22,
       "dueAt": "2026-12-18T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w22_v2_1000x1500.jpg",
-      "naslov": "Window 22 of 24 | Christmas Romance with a Secret from 1962",
-      "tekst": "A postcard. A box. A letter. The clues are finally starting to fit. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: A postcard. A box. A letter."
+      "fajl": "nh_24w_pin_w22_v3_1000x1500.jpg",
+      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
+      "tekst": "Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 18,
       "dueAt": "2026-12-19T01:00:00+01:00",
       "fajl": "nh_24w_w18_d_1080x1920.mp4",
-      "tekst": "Chicago offered her the dream job. She still hasn't said yes. 🕯️ (Window 18/24)"
+      "tekst": "POV: Chicago offers you the dream job. But you just found a reason to stay. 🕯️ (Window 18/24)",
+      "format": "P"
     },
     {
       "tip": "pin",
       "prozor": 23,
       "dueAt": "2026-12-19T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w23_v2_1000x1500.jpg",
-      "naslov": "Window 23 of 24 | Cozy Clean Christmas Romance Book",
-      "tekst": "One more night. One window left to light. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: One more night."
+      "fajl": "nh_24w_pin_w23_v3_1000x1500.jpg",
+      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
+      "tekst": "Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 19,
       "dueAt": "2026-12-20T01:00:00+01:00",
       "fajl": "nh_24w_w19_d_1080x1920.mp4",
-      "tekst": "She came to bring back a tradition. She didn't plan on finding a home. 🕯️ (Window 19/24)"
+      "tekst": "She came to bring back a tradition. She didn't plan on finding a home. 🕯️ (Window 19/24)",
+      "format": "D"
     },
     {
       "tip": "pin",
       "prozor": 24,
       "dueAt": "2026-12-20T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w24_v2_1000x1500.jpg",
-      "naslov": "Window 24 of 24 | Clean Small-Town Christmas Romance",
-      "tekst": "Christmas Eve on Orchard Lane. The last window. The whole town is watching. A sweet, clean small-town Christmas romance with a grumpy carpenter, a librarian with a deadline and a secret from 1962. Twenty-Four Windows by Noelle Hartley.",
-      "alt": "Couple in a snowy Vermont town at Christmas night, text: Christmas Eve on Orchard Lane."
+      "fajl": "nh_24w_pin_w24_v3_1000x1500.jpg",
+      "naslov": "Sweet Christmas Romance with a Secret from 1962",
+      "tekst": "Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
       "prozor": 20,
       "dueAt": "2026-12-21T01:00:00+01:00",
       "fajl": "nh_24w_w20_d_1080x1920.mp4",
-      "tekst": "Some windows stay dark for a reason. Some reasons stop mattering. 🕯️ (Window 20/24)"
+      "tekst": "If you love Hallmark Christmas movies, read this? Grumpy carpenter, sunshine librarian, a snowy Vermont small town and a secret from 1962. Clean, cozy, happy ending. ✅ (Window 20/24)",
+      "format": "L"
     },
     {
       "tip": "video",
       "prozor": 21,
       "dueAt": "2026-12-22T01:00:00+01:00",
       "fajl": "nh_24w_w21_d_1080x1920.mp4",
-      "tekst": "Three windows left. And the whole town is counting. 🕯️ (Window 21/24)"
+      "tekst": "POV: three windows left until Christmas Eve. And you're falling for the man who won't light his. 🕯️ (Window 21/24)",
+      "format": "P"
     },
     {
       "tip": "video",
       "prozor": 22,
       "dueAt": "2026-12-23T01:00:00+01:00",
       "fajl": "nh_24w_w22_d_1080x1920.mp4",
-      "tekst": "A postcard. A box. A letter. The clues are finally starting to fit. 🕯️ (Window 22/24)"
+      "tekst": "A postcard. A box. A letter. The clues are finally starting to fit. 🕯️ (Window 22/24)",
+      "format": "D"
     },
     {
       "tip": "video",
       "prozor": 23,
       "dueAt": "2026-12-24T01:00:00+01:00",
       "fajl": "nh_24w_w23_d_1080x1920.mp4",
-      "tekst": "One more night. One window left to light. 🕯️ (Window 23/24)"
+      "tekst": "Your next cozy read if you love? Grumpy carpenter, sunshine librarian, a snowy Vermont small town and a secret from 1962. Clean, cozy, happy ending. ✅ (Window 23/24)",
+      "format": "L"
     },
     {
       "tip": "video",
       "prozor": 24,
       "dueAt": "2026-12-25T01:00:00+01:00",
       "fajl": "nh_24w_w24_d_1080x1920.mp4",
-      "tekst": "Christmas Eve on Orchard Lane. The last window. The whole town is watching. 🕯️ (Window 24/24)"
+      "tekst": "POV: the whole town gathers for the last window. And this time, it lights up. 🕯️ (Window 24/24)",
+      "format": "P"
     }
   ],
-  "napomena": "Od 07.12.: format D (udica u prvoj sekundi, scene sa likovima, 8 s). Video = TikTok + Instagram, pin = Pinterest. Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi."
+  "napomena": "Od 08.12.: TikTok objave se zakazuju sa schedulingType 'notification' (Milos ih objavljuje iz TikTok aplikacije uz popularan zvuk); Instagram i Pinterest ostaju 'automatic'. Video stavka = TikTok (notification) + Instagram (automatic), pin = Pinterest. Pin title = polje naslov. Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi."
 }
