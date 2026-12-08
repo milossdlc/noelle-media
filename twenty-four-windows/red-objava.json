@@ -1,5 +1,5 @@
 {
-  "opis": "Red objava za Buffer (Noelle Hartley, Twenty-Four Windows). Limit je 10 zakazanih PO KANALU (provereno 08.12.). Ubrzano 08.12. po odluci Milosa: sve mora biti objavljeno do petka 11.12. Popunjavaj po najranijem dueAt; posle zakazivanja upisi 'zakazano': true i buffer id.",
+  "opis": "Red objava za Buffer (Noelle Hartley, Twenty-Four Windows). Limit je 10 zakazanih PO KANALU (provereno 08.12.). Ubrzano 08.12. po odluci Milosa: sve mora biti objavljeno do petka 11.12. Popunjavaj po najranijem dueAt; posle zakazivanja upisi 'zakazano': true i buffer id. Produzeno 08.12. po odluci Milosa: jedna video (TikTok+Instagram) i jedan pin dnevno do 24.12. (US datum), stavke x12 do x24.",
   "kanali": {
     "tiktok": "6b0811f78541f09ecbadf816",
     "instagram": "6b08115a8541f09ecbade831",
@@ -210,14 +210,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 12,
-      "dueAt": "2026-12-08T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w12_v3_1000x1500.jpg",
-      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
-      "tekst": "Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "prozor": 15,
+      "dueAt": "2026-12-08T13:00:00+01:00",
+      "fajl": "nh_24w_pin_w15_v3_1000x1500.jpg",
+      "naslov": "Clean Christmas Romance Books to Read This December",
+      "tekst": "Clean Christmas Romance Books to Read This December. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Clean Christmas Romance Books to Read This December, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
-      "buffer_id": "6b151638b4760ec00e5a708f"
+      "buffer_id": "6b17df031c781cfeae6d8732"
     },
     {
       "tip": "video",
@@ -233,14 +233,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 13,
-      "dueAt": "2026-12-09T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w13_v3_1000x1500.jpg",
-      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
-      "tekst": "Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "prozor": 16,
+      "dueAt": "2026-12-08T17:00:00+01:00",
+      "fajl": "nh_24w_pin_w16_v3_1000x1500.jpg",
+      "naslov": "Cozy Small-Town Christmas Romance (No Spice)",
+      "tekst": "Cozy Small-Town Christmas Romance (No Spice). Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Cozy Small-Town Christmas Romance (No Spice), cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
-      "buffer_id": "6b15163ab4760ec00e5a7198"
+      "buffer_id": "6b17df508962363c25ffac00"
     },
     {
       "tip": "video",
@@ -256,14 +256,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 14,
-      "dueAt": "2026-12-10T21:00:00+01:00",
-      "fajl": "nh_24w_pin_w14_v3_1000x1500.jpg",
-      "naslov": "Sweet Christmas Romance with a Secret from 1962",
-      "tekst": "Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "prozor": 12,
+      "dueAt": "2026-12-08T21:00:00+01:00",
+      "fajl": "nh_24w_pin_w12_v3_1000x1500.jpg",
+      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
+      "tekst": "Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
-      "buffer_id": "6b17041335962ff45d50248d"
+      "buffer_id": "6b151638b4760ec00e5a708f"
     },
     {
       "tip": "video",
@@ -277,17 +277,6 @@
         "tiktok": "6b17df028d4c04cb21ec57fa",
         "instagram": "6b17df021c781cfeae6d86af"
       }
-    },
-    {
-      "tip": "pin",
-      "prozor": 15,
-      "dueAt": "2026-12-08T13:00:00+01:00",
-      "fajl": "nh_24w_pin_w15_v3_1000x1500.jpg",
-      "naslov": "Clean Christmas Romance Books to Read This December",
-      "tekst": "Clean Christmas Romance Books to Read This December. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Clean Christmas Romance Books to Read This December, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
-      "zakazano": true,
-      "buffer_id": "6b17df031c781cfeae6d8732"
     },
     {
       "tip": "video",
@@ -304,14 +293,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 16,
-      "dueAt": "2026-12-08T17:00:00+01:00",
-      "fajl": "nh_24w_pin_w16_v3_1000x1500.jpg",
-      "naslov": "Cozy Small-Town Christmas Romance (No Spice)",
-      "tekst": "Cozy Small-Town Christmas Romance (No Spice). Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Cozy Small-Town Christmas Romance (No Spice), cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "prozor": 17,
+      "dueAt": "2026-12-09T01:00:00+01:00",
+      "fajl": "nh_24w_pin_w17_v3_1000x1500.jpg",
+      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
+      "tekst": "Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
-      "buffer_id": "6b17df508962363c25ffac00"
+      "buffer_id": "6b17df512ad9763be7333ca3"
     },
     {
       "tip": "video",
@@ -328,14 +317,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 17,
-      "dueAt": "2026-12-09T01:00:00+01:00",
-      "fajl": "nh_24w_pin_w17_v3_1000x1500.jpg",
-      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
-      "tekst": "Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "prozor": 18,
+      "dueAt": "2026-12-09T13:00:00+01:00",
+      "fajl": "nh_24w_pin_w18_v3_1000x1500.jpg",
+      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
+      "tekst": "Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
-      "buffer_id": "6b17df512ad9763be7333ca3"
+      "buffer_id": "6b17df528d4c04cb21ec8141"
     },
     {
       "tip": "video",
@@ -352,14 +341,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 18,
-      "dueAt": "2026-12-09T13:00:00+01:00",
-      "fajl": "nh_24w_pin_w18_v3_1000x1500.jpg",
-      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
-      "tekst": "Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "prozor": 19,
+      "dueAt": "2026-12-09T17:00:00+01:00",
+      "fajl": "nh_24w_pin_w19_v3_1000x1500.jpg",
+      "naslov": "Sweet Christmas Romance with a Secret from 1962",
+      "tekst": "Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
-      "buffer_id": "6b17df528d4c04cb21ec8141"
+      "buffer_id": "6b17df521c781cfeae6da15f"
     },
     {
       "tip": "video",
@@ -376,14 +365,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 19,
-      "dueAt": "2026-12-09T17:00:00+01:00",
-      "fajl": "nh_24w_pin_w19_v3_1000x1500.jpg",
-      "naslov": "Sweet Christmas Romance with a Secret from 1962",
-      "tekst": "Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "prozor": 13,
+      "dueAt": "2026-12-09T21:00:00+01:00",
+      "fajl": "nh_24w_pin_w13_v3_1000x1500.jpg",
+      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
+      "tekst": "Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
       "zakazano": true,
-      "buffer_id": "6b17df521c781cfeae6da15f"
+      "buffer_id": "6b15163ab4760ec00e5a7198"
     },
     {
       "tip": "video",
@@ -423,17 +412,6 @@
       }
     },
     {
-      "tip": "pin",
-      "prozor": 21,
-      "dueAt": "2026-12-10T13:00:00+01:00",
-      "fajl": "nh_24w_pin_w21_v3_1000x1500.jpg",
-      "naslov": "Cozy Small-Town Christmas Romance (No Spice)",
-      "tekst": "Cozy Small-Town Christmas Romance (No Spice). Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Cozy Small-Town Christmas Romance (No Spice), cozy Christmas book Twenty-Four Windows by Noelle Hartley",
-      "zakazano": true,
-      "buffer_id": "6b17df532ad9763be7333d2f"
-    },
-    {
       "tip": "video",
       "prozor": 17,
       "dueAt": "2026-12-10T03:00:00+01:00",
@@ -448,12 +426,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 22,
-      "dueAt": "2026-12-10T17:00:00+01:00",
-      "fajl": "nh_24w_pin_w22_v3_1000x1500.jpg",
-      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
-      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+      "prozor": 21,
+      "dueAt": "2026-12-10T13:00:00+01:00",
+      "fajl": "nh_24w_pin_w21_v3_1000x1500.jpg",
+      "naslov": "Cozy Small-Town Christmas Romance (No Spice)",
+      "tekst": "Cozy Small-Town Christmas Romance (No Spice). Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Cozy Small-Town Christmas Romance (No Spice), cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "zakazano": true,
+      "buffer_id": "6b17df532ad9763be7333d2f"
     },
     {
       "tip": "video",
@@ -465,12 +445,12 @@
     },
     {
       "tip": "pin",
-      "prozor": 23,
-      "dueAt": "2026-12-11T01:00:00+01:00",
-      "fajl": "nh_24w_pin_w23_v3_1000x1500.jpg",
-      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
-      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+      "prozor": 22,
+      "dueAt": "2026-12-10T17:00:00+01:00",
+      "fajl": "nh_24w_pin_w22_v3_1000x1500.jpg",
+      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
@@ -482,12 +462,14 @@
     },
     {
       "tip": "pin",
-      "prozor": 24,
-      "dueAt": "2026-12-11T13:00:00+01:00",
-      "fajl": "nh_24w_pin_w24_v3_1000x1500.jpg",
+      "prozor": 14,
+      "dueAt": "2026-12-10T21:00:00+01:00",
+      "fajl": "nh_24w_pin_w14_v3_1000x1500.jpg",
       "naslov": "Sweet Christmas Romance with a Secret from 1962",
-      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
-      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+      "tekst": "Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley",
+      "zakazano": true,
+      "buffer_id": "6b17041335962ff45d50248d"
     },
     {
       "tip": "video",
@@ -496,6 +478,15 @@
       "fajl": "nh_24w_w20_d_1080x1920.mp4",
       "tekst": "🎁 FREE on Kindle Dec 10 to 14 only!\n\nIf you love Hallmark Christmas movies, read this? Grumpy carpenter, sunshine librarian, a snowy Vermont small town and a secret from 1962. Clean, cozy, happy ending. ✅ (Window 20/24)",
       "format": "L"
+    },
+    {
+      "tip": "pin",
+      "prozor": 23,
+      "dueAt": "2026-12-11T01:00:00+01:00",
+      "fajl": "nh_24w_pin_w23_v3_1000x1500.jpg",
+      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
     },
     {
       "tip": "video",
@@ -514,6 +505,15 @@
       "format": "D"
     },
     {
+      "tip": "pin",
+      "prozor": 24,
+      "dueAt": "2026-12-11T13:00:00+01:00",
+      "fajl": "nh_24w_pin_w24_v3_1000x1500.jpg",
+      "naslov": "Sweet Christmas Romance with a Secret from 1962",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! Sweet Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Sweet Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
       "tip": "video",
       "prozor": 23,
       "dueAt": "2026-12-11T14:00:00+01:00",
@@ -528,6 +528,227 @@
       "fajl": "nh_24w_w24_d_1080x1920.mp4",
       "tekst": "🎁 FREE on Kindle Dec 10 to 14 only!\n\nPOV: the whole town gathers for the last window. And this time, it lights up. 🕯️ (Window 24/24)",
       "format": "P"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x12",
+      "dueAt": "2026-12-12T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x12_1000x1500.jpg",
+      "naslov": "FREE Christmas Romance on Kindle This Weekend",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! FREE Christmas Romance on Kindle This Weekend. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "FREE Christmas Romance on Kindle This Weekend, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x12",
+      "format": "D",
+      "dueAt": "2026-12-13T01:00:00+01:00",
+      "fajl": "nh_24w_x12_1080x1920.mp4",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only!\n\nThis Christmas romance is FREE on Kindle right now. Grumpy carpenter. Sunshine librarian. A secret from 1962. 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x13",
+      "dueAt": "2026-12-13T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x13_1000x1500.jpg",
+      "naslov": "Free Kindle Christmas Romance: Clean and Cozy",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! Free Kindle Christmas Romance: Clean and Cozy. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Free Kindle Christmas Romance: Clean and Cozy, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x13",
+      "format": "P",
+      "dueAt": "2026-12-14T01:00:00+01:00",
+      "fajl": "nh_24w_x13_1080x1920.mp4",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only!\n\nPOV: your next Christmas read is free this weekend. Cozy, clean, snowy Vermont. Free until Monday. 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x14",
+      "dueAt": "2026-12-14T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x14_1000x1500.jpg",
+      "naslov": "Last Day FREE: Cozy Small-Town Christmas Romance",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only! Last Day FREE: Cozy Small-Town Christmas Romance. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Last Day FREE: Cozy Small-Town Christmas Romance, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x14",
+      "format": "D",
+      "dueAt": "2026-12-15T01:00:00+01:00",
+      "fajl": "nh_24w_x14_1080x1920.mp4",
+      "tekst": "🎁 FREE on Kindle Dec 10 to 14 only!\n\nLAST DAY: this cozy Christmas romance is FREE. Free on Kindle until midnight. Then it's gone. 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x15",
+      "dueAt": "2026-12-15T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x15_1000x1500.jpg",
+      "naslov": "Grumpy x Sunshine Christmas Romance to Read Now",
+      "tekst": "Grumpy x Sunshine Christmas Romance to Read Now. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Grumpy x Sunshine Christmas Romance to Read Now, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x15",
+      "format": "D",
+      "dueAt": "2026-12-16T01:00:00+01:00",
+      "fajl": "nh_24w_x15_1080x1920.mp4",
+      "tekst": "He doesn't do Christmas. She runs the town advent. Guess who ends up hanging the lights. 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x16",
+      "dueAt": "2026-12-16T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x16_1000x1500.jpg",
+      "naslov": "Christmas Books to Read Before December 25",
+      "tekst": "Christmas Books to Read Before December 25. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Christmas Books to Read Before December 25, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x16",
+      "format": "L",
+      "dueAt": "2026-12-17T01:00:00+01:00",
+      "fajl": "nh_24w_x16_1080x1920.mp4",
+      "tekst": "Read this before Christmas if you love: Grumpy carpenter, sunshine librarian, snowy Vermont small town, a secret from 1962, clean cozy happy ending ✅ 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x17",
+      "dueAt": "2026-12-17T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x17_1000x1500.jpg",
+      "naslov": "Books That Feel Like a Hallmark Christmas Movie",
+      "tekst": "Books That Feel Like a Hallmark Christmas Movie. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Books That Feel Like a Hallmark Christmas Movie, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x17",
+      "format": "D",
+      "dueAt": "2026-12-18T01:00:00+01:00",
+      "fajl": "nh_24w_x17_1080x1920.mp4",
+      "tekst": "She has 24 days in his town. He has one window he won't light. 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x18",
+      "dueAt": "2026-12-18T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x18_1000x1500.jpg",
+      "naslov": "Christmas Romance with a Secret from 1962",
+      "tekst": "Christmas Romance with a Secret from 1962. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Christmas Romance with a Secret from 1962, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x18",
+      "format": "P",
+      "dueAt": "2026-12-19T01:00:00+01:00",
+      "fajl": "nh_24w_x18_1080x1920.mp4",
+      "tekst": "POV: a 1962 postcard falls out of an old book. And it's signed only \"J.\" 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x19",
+      "dueAt": "2026-12-19T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x19_1000x1500.jpg",
+      "naslov": "Clean Christmas Romance Books (No Spice)",
+      "tekst": "Clean Christmas Romance Books (No Spice). Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Clean Christmas Romance Books (No Spice), cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x19",
+      "format": "D",
+      "dueAt": "2026-12-20T01:00:00+01:00",
+      "fajl": "nh_24w_x19_1080x1920.mp4",
+      "tekst": "One week to Christmas. One window still dark. Clean, cozy, happy ending guaranteed. 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x20",
+      "dueAt": "2026-12-20T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x20_1000x1500.jpg",
+      "naslov": "Cozy Christmas Books for a Snowy Weekend",
+      "tekst": "Cozy Christmas Books for a Snowy Weekend. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Cozy Christmas Books for a Snowy Weekend, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x20",
+      "format": "L",
+      "dueAt": "2026-12-21T01:00:00+01:00",
+      "fajl": "nh_24w_x20_1080x1920.mp4",
+      "tekst": "Your Sunday cozy read if you love: Grumpy carpenter, sunshine librarian, snowy Vermont small town, a secret from 1962, clean cozy happy ending ✅ 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x21",
+      "dueAt": "2026-12-21T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x21_1000x1500.jpg",
+      "naslov": "Small-Town Christmas Romance Set in Vermont",
+      "tekst": "Small-Town Christmas Romance Set in Vermont. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Small-Town Christmas Romance Set in Vermont, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x21",
+      "format": "D",
+      "dueAt": "2026-12-22T01:00:00+01:00",
+      "fajl": "nh_24w_x21_1080x1920.mp4",
+      "tekst": "A small town. 24 windows. One secret from 1962. The coziest Christmas read of the year. 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x22",
+      "dueAt": "2026-12-22T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x22_1000x1500.jpg",
+      "naslov": "Last-Minute Christmas Read: Sweet and Clean",
+      "tekst": "Last-Minute Christmas Read: Sweet and Clean. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Last-Minute Christmas Read: Sweet and Clean, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x22",
+      "format": "P",
+      "dueAt": "2026-12-23T01:00:00+01:00",
+      "fajl": "nh_24w_x22_1080x1920.mp4",
+      "tekst": "POV: 3 days to Christmas and you need a cozy read. Clean, sweet and set in snowy Vermont. 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x23",
+      "dueAt": "2026-12-23T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x23_1000x1500.jpg",
+      "naslov": "Christmas Eve Reading List: Cozy Romance",
+      "tekst": "Christmas Eve Reading List: Cozy Romance. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Christmas Eve Reading List: Cozy Romance, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x23",
+      "format": "L",
+      "dueAt": "2026-12-24T01:00:00+01:00",
+      "fajl": "nh_24w_x23_1080x1920.mp4",
+      "tekst": "Christmas Eve Eve reading list: Grumpy carpenter, sunshine librarian, snowy Vermont small town, a secret from 1962, clean cozy happy ending ✅ 🕯️"
+    },
+    {
+      "tip": "pin",
+      "prozor": "x24",
+      "dueAt": "2026-12-24T21:00:00+01:00",
+      "fajl": "nh_24w_pin_x24_1000x1500.jpg",
+      "naslov": "Christmas Eve Book: Clean Small-Town Romance",
+      "tekst": "Christmas Eve Book: Clean Small-Town Romance. Twenty-Four Windows by Noelle Hartley: a sweet, clean small-town Christmas romance set in snowy Vermont. Grumpy carpenter meets sunshine librarian, 24 advent windows and a secret from 1962. Cozy holiday read, no spice, happy ending. Perfect for fans of Hallmark Christmas movies and Christmas book lists.",
+      "alt": "Christmas Eve Book: Clean Small-Town Romance, cozy Christmas book Twenty-Four Windows by Noelle Hartley"
+    },
+    {
+      "tip": "video",
+      "prozor": "x24",
+      "format": "D",
+      "dueAt": "2026-12-25T01:00:00+01:00",
+      "fajl": "nh_24w_x24_1080x1920.mp4",
+      "tekst": "Christmas Eve read: the whole town lights the last window. Grab a blanket and a cocoa. 🕯️"
     }
   ],
   "napomena": "TikTok, Instagram i Pinterest idu automatski (Milos 08.12.: TikTok ostaje automatski). Video stavka = TikTok + Instagram, pin = Pinterest. Pin title = polje naslov. Tekst objave = tekst + prazan red + zavrsetak_teksta + prazan red + hashtagovi. Free Book Promotion Twenty-Four Windows 10.-14.12. (Pacific); objave u tom periodu pocinju sa '🎁 FREE on Kindle Dec 10 to 14 only!'."
